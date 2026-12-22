@@ -1,0 +1,5 @@
+name: "markitdown_convert"
+title: "MarkItDown 文件转 Markdown"
+description: "把本地 PDF、Word、PPT、HTML、CSV 等文件转换成 Markdown 时使用已安装的 MarkItDown CLI。"
+category: "Work and knowledge"
+include_in_prompt: true

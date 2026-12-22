@@ -1,0 +1,5 @@
+name: "anthropics_skills_index"
+title: "Anthropic Skills 索引"
+description: "从 anthropics/skills 官方示例集中挑选单个技能时使用，先查索引再逐个审查适配。"
+category: "Work and knowledge"
+include_in_prompt: false

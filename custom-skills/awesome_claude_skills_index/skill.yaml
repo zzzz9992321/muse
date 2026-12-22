@@ -1,0 +1,5 @@
+name: "awesome_claude_skills_index"
+title: "Awesome Claude Skills 索引"
+description: "从 ComposioHQ/awesome-claude-skills 合集中挑选单个技能时使用，先查索引再逐个审查适配，不批量安装。"
+category: "Work and knowledge"
+include_in_prompt: false

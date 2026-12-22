@@ -1,0 +1,5 @@
+name: "mcp_reference_servers_index"
+title: "MCP 参考服务器索引"
+description: "了解 modelcontextprotocol/servers 七个参考服务器及在 Muse 中的接入路线时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

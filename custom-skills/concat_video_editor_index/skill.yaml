@@ -1,0 +1,5 @@
+name: "concat_video_editor_index"
+title: "Concat 视频剪辑索引"
+description: "了解免费开源剪辑软件 Concat 的定位、下载与 MCP 接入方式时使用，本机未安装该应用。"
+category: "Work and knowledge"
+include_in_prompt: false

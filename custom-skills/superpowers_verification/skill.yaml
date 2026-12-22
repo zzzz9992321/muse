@@ -1,0 +1,5 @@
+name: "superpowers_verification"
+title: "完成前验证"
+description: "在声称工作完成、修复或通过之前，用新鲜的验证证据支撑结论。"
+category: "Work and knowledge"
+include_in_prompt: true

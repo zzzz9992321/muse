@@ -1,0 +1,5 @@
+name: "superpowers_writing_plans"
+title: "编写实施计划"
+description: "把已确认的规格或需求拆成可执行、可验证的小任务计划。"
+category: "Work and knowledge"
+include_in_prompt: false

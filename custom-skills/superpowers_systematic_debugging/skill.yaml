@@ -1,0 +1,5 @@
+name: "superpowers_systematic_debugging"
+title: "系统化排障"
+description: "遇到 bug、测试失败或意外行为时，先找根因再修复的四阶段排障流程。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "muse_video_prompts"
+title: "Muse 视频提示词"
+description: "为 Muse 视频生成编写结构化提示词时使用，含分类法、模板骨架和填写清单。"
+category: "Work and knowledge"
+include_in_prompt: true

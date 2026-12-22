@@ -1,0 +1,5 @@
+name: "scrapling_web_scraping_index"
+title: "Scrapling 抓取索引与护栏"
+description: "评估网页抓取方案时了解 Scrapling 的定位与合规边界，默认不安装其反检测抓取能力。"
+category: "Work and knowledge"
+include_in_prompt: false
