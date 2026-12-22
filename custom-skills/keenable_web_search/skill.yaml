@@ -1,0 +1,5 @@
+name: "keenable_web_search"
+title: "Keenable 网页搜索与抓取"
+description: "用 Keenable 托管 MCP 做实时网页搜索和页面转 Markdown 抓取时使用，无需 API Key。"
+category: "Work and knowledge"
+include_in_prompt: true

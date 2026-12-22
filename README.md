@@ -4,8 +4,9 @@
 
 ## 内容
 
-- `custom-skills/`：12 个自定义技能，每个技能包含 `SKILL.md`、`skill.yaml` 和 `SOURCE.md`（来源与许可证说明）。
-- `CHEATSHEET.md`：12 个技能的一句话用法速查表。
+- `custom-skills/`：13 个自定义技能，每个技能包含 `SKILL.md`、`skill.yaml` 和 `SOURCE.md`（来源与许可证说明）。
+- `CHEATSHEET.md`：技能一句话用法速查表。
+- `custom-connectors/custom.keenable/`：Keenable 连接器（无 Key 的 MCP 客户端与说明），`keenable_web_search` 技能依赖它。
 
 ## 说明
 

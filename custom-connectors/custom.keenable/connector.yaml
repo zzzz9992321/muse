@@ -1,0 +1,6 @@
+id: "custom.keenable"
+title: "Keenable"
+description: "Use Keenable hosted MCP for live web search and clean Markdown page fetch, keyless public tier."
+include_in_prompt: true
+require_auth: false
+aliases: ["keenable.ai"]
